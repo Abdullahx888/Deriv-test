@@ -1,0 +1,58 @@
+[
+  {
+    "ticket_id": "T001",
+    "subject": "Cannot log into my account",
+    "message": "I have been trying to log in for two days but keep getting an 'invalid credentials' error. I have already reset my password twice and it still doesn't work.",
+    "channel": "email",
+    "created_at": "2026-05-20T08:15:00Z"
+  },
+  {
+    "ticket_id": "T002",
+    "subject": "Double charged on my last invoice",
+    "message": "My credit card was charged twice for the same invoice #INV-2045. Please refund the duplicate charge as soon as possible.",
+    "channel": "chat",
+    "created_at": "2026-05-20T09:30:00Z"
+  },
+  {
+    "ticket_id": "T003",
+    "subject": "App crashes on startup",
+    "message": "Every time I open the mobile app it crashes immediately after the splash screen. I am on Android 14 with the latest app version. I have reinstalled the app three times.",
+    "channel": "email",
+    "created_at": "2026-05-20T10:00:00Z"
+  },
+  {
+    "ticket_id": "T004",
+    "subject": "How do I export my data?",
+    "message": "I want to download all my historical transaction data. Is there an export feature? I cannot find it anywhere in the settings.",
+    "channel": "chat",
+    "created_at": "2026-05-20T10:45:00Z"
+  },
+  {
+    "ticket_id": "T005",
+    "subject": "Account suspended without warning",
+    "message": "My account was suspended this morning without any prior notice or explanation. I need this resolved urgently as I am unable to process payments for my business.",
+    "channel": "phone",
+    "created_at": "2026-05-20T11:00:00Z"
+  },
+  {
+    "ticket_id": "T006",
+    "subject": "Wrong currency shown on dashboard",
+    "message": "My dashboard is showing amounts in USD but my account is set to EUR. The conversion rates are also not being applied correctly.",
+    "channel": "email",
+    "created_at": "2026-05-20T11:30:00Z"
+  },
+  {
+    "ticket_id": "T007",
+    "subject": "Subscription plan question",
+    "message": "What is the difference between the Pro and Enterprise plans? I am considering upgrading but want to understand what additional features I will get.",
+    "channel": "chat",
+    "created_at": "2026-05-20T12:00:00Z"
+  },
+  {
+    "ticket_id": "T008",
+    "subject": "API rate limit errors",
+    "message": "We are hitting rate limit errors on the /transactions endpoint despite being well within our plan quota. Error code: 429. This is blocking our production integration.",
+    "channel": "email",
+    "created_at": "2026-05-20T12:30:00Z"
+  }
+]

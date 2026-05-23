@@ -1,0 +1,26 @@
+{
+  "allowed_categories": [
+    "billing",
+    "technical",
+    "account",
+    "general",
+    "other"
+  ],
+  "allowed_priorities": [
+    "urgent",
+    "high",
+    "normal",
+    "low"
+  ],
+  "routing_rules": {
+    "billing": "billing_queue",
+    "technical": "tech_support_queue",
+    "account": "account_management_queue",
+    "general": "general_support_queue",
+    "other": "manual_review_queue"
+  },
+  "reply_word_limit": 80,
+  "escalation_confidence_threshold": 0.60,
+  "model": "llama-3.3-70b-versatile",
+  "provider": "groq"
+}
