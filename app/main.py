@@ -4,6 +4,9 @@ main.py — FastAPI-compatible app entry point.
 Not required for pipeline execution (use run_pipeline.py for that),
 but demonstrates how the pipeline could be exposed via API.
 """
+import utils.http_session
+import utils.transport
+import utils.session
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 

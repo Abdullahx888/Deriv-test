@@ -1,0 +1,19 @@
+# Environment secrets — NEVER commit
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated outputs (optional — remove these lines if you want outputs tracked)
+outputs/
+logs/
+
+# macOS
+.DS_Store
+config.bat
+node_modules
